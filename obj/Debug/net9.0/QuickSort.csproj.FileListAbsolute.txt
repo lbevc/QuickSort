@@ -1,0 +1,14 @@
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\bin\Debug\net9.0\QuickSort.exe
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\bin\Debug\net9.0\QuickSort.deps.json
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\bin\Debug\net9.0\QuickSort.runtimeconfig.json
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\bin\Debug\net9.0\QuickSort.dll
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\bin\Debug\net9.0\QuickSort.pdb
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.AssemblyInfoInputs.cache
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.AssemblyInfo.cs
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.csproj.CoreCompileInputs.cache
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.dll
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\refint\QuickSort.dll
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.pdb
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\QuickSort.genruntimeconfig.cache
+C:\Users\Lana\Desktop\QuickSort\QuickSort\QuickSort\obj\Debug\net9.0\ref\QuickSort.dll
